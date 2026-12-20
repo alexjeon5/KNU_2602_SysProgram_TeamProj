@@ -167,7 +167,9 @@ ls
 [데모 영상 링크]
 https://youtu.be/XK97emroXQ0?si=5fkSufovUM7hx-7n
 
-
+[스크린샷]
+<img width="476" height="310" alt="시프1" src="https://github.com/user-attachments/assets/694044b3-1acd-400f-a72b-69e010921efd" />
+<img width="473" height="308" alt="시프2" src="https://github.com/user-attachments/assets/0f7ee403-fcc6-40ac-b8ab-2a01fa796ec5" />
 
 ## 팀원 정보
 
